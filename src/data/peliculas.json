@@ -1,5 +1,18 @@
 [
   {
+    "id": "letterboxd-review-1673409524",
+    "titulo": "Werwulf",
+    "anio": 2026,
+    "vista": "2027-01-01",
+    "calificacion": 4,
+    "gusto": true,
+    "revision": false,
+    "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0",
+    "resena": "primera peli del año. La paleta de colores está impresionante, Dafoe Look present. Siguiendo con la tradición de ver eggers con nolo a principio de año, esta vez con dos invitados muy especiales",
+    "enlace": "https://letterboxd.com/migaresil/film/werwulf/",
+    "tmdb": 1421903
+  },
+  {
     "id": "letterboxd-watch-1668220002",
     "titulo": "Casino Royale",
     "anio": 2006,
